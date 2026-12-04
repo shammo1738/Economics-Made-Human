@@ -2,8 +2,8 @@
  * Homepage touches:
  *  - Graph-paper hero: React Bits "Dot Grid" (assets/js/DotGrid.js)
  *  - Invisible forces in the Playground: React Bits "Magnet Lines" (assets/js/MagnetLines.js)
- *  - "It's in your…" rotating line, read-along About heading, turning stamp and
- *    click sparks, based on React Bits Rotating Text, Scroll Reveal, Circular Text
+ *  - "It's in your…" rotating line, turning stamp and
+ *    click sparks, based on React Bits Rotating Text, Circular Text
  *    and Click Spark, built with GSAP (https://gsap.com).
  * React Bits by David Haz: https://reactbits.dev (MIT + Commons Clause).
  */
@@ -73,16 +73,6 @@
     gsap.delayedCall(2.4, step);
   }
 
-  /* ---------------- E. Read-along heading (ScrollReveal) ---------------- */
-  function initRead() {
-    const h = $('.about-copy h2'); if (!h) return;
-    const split = SplitText.create(h, { type: 'words' });
-    gsap.fromTo(split.words, { opacity: 0.16 }, {
-      opacity: 1, ease: 'none', stagger: 0.1,
-      scrollTrigger: { trigger: h, start: 'top 90%', end: 'bottom 70%', scrub: true }
-    });
-  }
-
   /* ---------------- F. Turning stamp (CircularText) ---------------- */
   function initStamp() {
     const st = $('.about-stamp'); if (!st) return;
@@ -144,7 +134,6 @@
     if (window.RB?.MagnetLines) safe('forces', initForces);
     if (hasGsap) {
       safe('rotate', initRotate);
-      if (!reduce) safe('read', initRead);
       safe('stamp', initStamp);
     }
     safe('spark', initSpark);
