@@ -170,6 +170,7 @@ body.gdrawer-on .gdrawer-tab{opacity:0;pointer-events:none}
 .static-cta{margin-top:54px;background:#e9efdf;border:1px solid #cad8bc;border-radius:9px;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:22px}
 .static-cta p{font-size:15px;line-height:1.7;color:#526743;max-width:460px}.static-cta strong{color:var(--ink)}
 @media(max-width:800px){.static-lesson .reader-sidebar{position:static}.static-lesson .sidebar-cta{margin-left:0;margin-right:0}.static-cta{flex-direction:column;align-items:flex-start}}
-.lesson-index{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:26px 0;border-top:1px solid var(--line);font-size:14.5px}
-.lesson-index>span{font-size:12.5px;font-weight:700;letter-spacing:1.4px;color:#859276;margin-right:6px}
-.lesson-index a{color:var(--text)}.lesson-index a:hover{color:var(--orange)}
+.all-lessons .section-heading h1{font-size:43px;line-height:1.12;letter-spacing:-1.8px;font-weight:400}
+.all-lessons .inline-link{text-decoration:underline;text-underline-offset:3px;color:var(--forest)}
+@media(max-width:1100px){.all-lessons .section-heading h1{font-size:38px}}
+@media(max-width:600px){.all-lessons .section-heading h1{font-size:34px}}
