@@ -157,3 +157,19 @@ body.gdrawer-on .gdrawer-tab{opacity:0;pointer-events:none}
 
 /* G. sparks */
 .idea-sparks{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:95}
+/* ---------- Static lesson pages (/lessons/<id>/), built by scripts/build-lessons.mjs ---------- */
+.static-lesson .sidebar-title{font-size:27px;letter-spacing:-.8px;line-height:1.15;margin-top:12px;font-weight:600;color:var(--ink)}
+.static-lesson .sidebar-cta{margin:26px 12px 0;display:grid;gap:10px}.static-lesson .sidebar-cta .button{justify-content:center}.static-lesson .sidebar-cta small{font-size:13px;line-height:1.6;color:#8b9481}
+.static-intro{font-size:17px;line-height:1.75;color:#687262;margin-bottom:8px}
+.static-step{margin-top:54px;padding-top:40px;border-top:1px solid var(--line);scroll-margin-top:110px}
+.static-step h2{font-size:31px;letter-spacing:-1px;line-height:1.2;margin-bottom:18px}
+.static-options{margin:20px 0 0 22px;display:grid;gap:10px;font-size:15.5px;line-height:1.7;color:#4f5f4c}.static-options li{padding-left:6px}
+.static-reveal{margin-top:22px;border:1px solid #cad8bc;border-radius:8px;background:#f2f5ec}
+.static-reveal summary{cursor:pointer;padding:14px 18px;font-size:15px;font-weight:600;color:var(--forest)}
+.static-reveal p{padding:0 18px 16px;font-size:15px;line-height:1.8;color:#526743}.static-reveal p strong{display:block;color:var(--ink);margin-bottom:4px}
+.static-cta{margin-top:54px;background:#e9efdf;border:1px solid #cad8bc;border-radius:9px;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.static-cta p{font-size:15px;line-height:1.7;color:#526743;max-width:460px}.static-cta strong{color:var(--ink)}
+@media(max-width:800px){.static-lesson .reader-sidebar{position:static}.static-lesson .sidebar-cta{margin-left:0;margin-right:0}.static-cta{flex-direction:column;align-items:flex-start}}
+.lesson-index{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:26px 0;border-top:1px solid var(--line);font-size:14.5px}
+.lesson-index>span{font-size:12.5px;font-weight:700;letter-spacing:1.4px;color:#859276;margin-right:6px}
+.lesson-index a{color:var(--text)}.lesson-index a:hover{color:var(--orange)}

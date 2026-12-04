@@ -1,4 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://economicsmadehuman.netlify.app/</loc></url>
+  <url><loc>https://economicsmadehuman.netlify.app/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/scarcity/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/opportunity-cost/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/at-the-margin/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/supply-demand/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/equilibrium/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/elasticity/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/externalities/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/gdp/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/inflation/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/interest-rates/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/unemployment/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://economicsmadehuman.netlify.app/lessons/trade/</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>
