@@ -79,7 +79,7 @@
     const split = SplitText.create(h, { type: 'words' });
     gsap.fromTo(split.words, { opacity: 0.16 }, {
       opacity: 1, ease: 'none', stagger: 0.1,
-      scrollTrigger: { trigger: h, start: 'top 85%', end: 'bottom 45%', scrub: true }
+      scrollTrigger: { trigger: h, start: 'top 90%', end: 'bottom 70%', scrub: true }
     });
   }
 
